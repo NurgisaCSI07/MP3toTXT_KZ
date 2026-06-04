@@ -1,0 +1,13 @@
+.venv/
+.idea/
+__pycache__/
+
+credentials.json
+token.json
+
+audio_downloads/
+transcripts/
+
+*.pyc
+
+model/model.pt
